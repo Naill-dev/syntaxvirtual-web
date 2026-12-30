@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /dashboard
+Sitemap: https://www.syntaxvirtual.com/sitemap.xml
